@@ -1,0 +1,24 @@
+div {
+    background: url("../../../assets/images/estrellas2.jpg");
+    background-repeat: center;
+    background-attachment: fixed;
+    width:100%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.fade-in-from-black {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background-color: black;
+  opacity: 1;
+  animation: fadeOutBlack 1s forwards;
+  z-index: 9999;
+}
+
+@keyframes fadeOutBlack {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

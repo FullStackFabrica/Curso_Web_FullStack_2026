@@ -1,0 +1,18 @@
+<!---->
+<div class="fade-to-black" [class.active]="isFadingToBlack"></div>
+
+<div class="banner-container" [class.fade-out]="isFadingOut">
+ 
+  <canvas id="matrix-canvas" class="banner"></canvas>
+  
+  <div *ngIf="mostrarTarjeta" class="tarjeta-negra centered">
+    <h3 [innerHTML]="mensajeActual.titulo"></h3>
+    <p [innerHTML]="mensajeActual.parrafo"></p>
+
+    <!-- conejo solo si mostrarConejo es true -->
+     <button class="btn-conejo" (click)="irAOtraPagina()">
+      <img *ngIf="mostrarConejo" src="./assets/images/conejo.png" alt="Conejo" class="conejo-en-tarjeta">
+     </button>
+  </div>
+
+</div>

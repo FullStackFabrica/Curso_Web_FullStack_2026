@@ -1,0 +1,142 @@
+
+#matrix-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.banner-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.banner-container {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.banner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.conejo {
+  position: absolute;
+  width: 100px;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  z-index: 2;
+  animation: latido 2s infinite ease-in-out;
+}
+
+.tarjeta-negra {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #e7ebe7;
+  padding: 1rem;
+  border-radius: 8px;
+  max-width: 500px;
+  box-shadow: 0 0 10px #0f0;
+  transition: opacity 0.3s;
+  font-family: 'Courier New', monospace;
+}
+
+@keyframes latido {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+}
+
+.fade-to-black {
+  pointer-events: none; /* no interfiere con clicks */
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+  opacity: 0;
+  transition: opacity 1s ease;
+  z-index: 9999;
+}
+
+.fade-to-black.active {
+  opacity: 1;
+  pointer-events: auto; /* bloquea interacciones mientras está activo */
+}
+
+@keyframes fadeInBlack {
+  to {
+    opacity: 1;
+  }
+}
+
+.tarjeta-negra.centered {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  opacity: 0;
+  animation: fadeInTarjeta 1s forwards;
+}
+
+@keyframes fadeInTarjeta {
+  to {
+    opacity: 1;
+  }
+}
+
+.conejo-en-tarjeta {
+  width: 120px;
+  display: block;
+  margin: 10px auto 0 auto;
+  opacity: 0;
+  animation: conejoFadeBounce 2s forwards; /* fade-in + rebote inicial */
+}
+
+@keyframes conejoFadeBounce {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* rebote infinito después del fade-in */
+.conejo-en-tarjeta {
+  animation: conejoFadeBounce 2s forwards, bounce 2s 2s infinite ease-in-out;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.btn-conejo{
+  border:none;
+  background:none;
+  cursor:pointer
+}

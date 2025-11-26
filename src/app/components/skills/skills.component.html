@@ -1,0 +1,54 @@
+<!---------SECCION SKILLS-------------->
+
+<section id="skills" class="recuadro">
+    <div class="seccion">
+      <!-------TITULO DE SECCION------->
+      <div class="titulo-seccion">
+        <h2 class="titular">Skills</h2>
+        <br>
+        <p class="explicacion">Algunas de las tecnologías que aprenderemos:</p>
+      </div>
+      <!------------------->      
+      <hr>
+      <!--------Hard Skills--------------------->
+      
+        <!------------------------->      
+      <div class="herramientas">
+  <!-- Aplicás el *ngFor a los hijos -->
+   <br>
+  <div class="skills" *ngFor="let skill of datosSkills">
+    <span>
+      <i class="{{ skill.img_Skill }}" [ngStyle]="{ 'color': skill.colorSkill }"></i>
+    </span>    
+    <span [style.color]="skill.colorSkill">{{ skill.nombreSkill }}</span>
+  </div>
+</div>
+<br>
+      
+      <hr>
+
+      <!------------Soft Skills---------------->
+
+      <div  id="soft-skills">
+        <!-----(a futuro se implementara la creacion, edicion y eliminacion de las soft skills)
+          <app-boton-agregar></app-boton-agregar>
+         -->
+          <br>
+          <h4>Habilidades Blandas</h4>          
+      </div>
+        <!------------------------->
+      <div class="row container-fluid">
+          <!-----------Trabajo en equipo------------->
+          <div class="skills col-9">
+            <div class="nombre-habilidad">
+              <p class="explicacion">Trabajo en equipo  -  Comunicación efectiva  -  Resiliencia  -  Resolución de problemas</p>
+            </div>
+          </div>          
+      </div>    
+      <!---------------------------------------------------------->
+      <hr>        
+    </div>    
+</section>
+
+<!-------------------------------->
+

@@ -1,0 +1,109 @@
+/*------BARRA DE NAVEGACION---------*/
+
+#navegacion {    
+    height: 60px;
+    display: flexbox;
+    align-items: center;
+    background: black;
+    color: white;
+    font-weight: 600;
+    align-content: center;
+    width:100%;
+}
+
+#navegacion a{
+  margin-left:5px
+}
+
+/*------LOGO Argentina Programa---------*/
+
+#logoargentina {
+  top: 15px;
+  height:40px;
+  width:100%;
+}
+
+
+.span1 {
+  position: absolute;
+  left: 75px;
+  top: 17px;
+  font-size:20px
+}
+  
+
+
+
+/*--------BOTON LOGIN-------*/
+
+.boton-login {
+  margin-left: 3px;
+  margin-right: 200px;
+}
+
+@media (max-width: 450px) {
+  .span1 {display:none}
+}
+
+#linke {
+  margin-right:100px
+}
+
+
+
+.span1 {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid white; /* cursor estilo máquina de escribir */
+  width: 0; /* se irá expandiendo */
+  /*animation: escribir 2s steps(17) forwards, parpadear 0.5s step-end infinite alternate 2s, repetir 5s infinite;*/
+  animation: escribir 2s steps(17) 1s forwards,  /* más lento */
+             parpadear 0.5s step-end infinite alternate 1s;         /* ajustar repetición */
+
+}
+
+/* Animación de escribir */
+@keyframes escribir {
+  from { width: 0; }
+  to { width: 17ch; } /* cantidad de caracteres */
+}
+
+/* Cursor parpadeando */
+@keyframes parpadear {
+  from { border-color: white; }
+  to { border-color: transparent; }
+}
+
+/* Repetir la animación */
+@keyframes repetir {
+  0%, 40% { width: 0; }
+  41%, 100% { width: 17ch; }
+}
+
+.up {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor:pointer
+}
+
+.up svg {
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 50%;
+  animation: girar 4s linear infinite;
+  fill: #ff69b4;     
+}
+
+/* Animación de giro */
+@keyframes girar {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,46 @@
+<!-------SECCION CONTACTO--------->
+
+<section id="contacto" class="recuadro contacto">
+    <div class="container-fluid seccion">
+        <div class="titulo-seccion">
+           <h2 class="titular">Contacto</h2> 
+        </div>        
+        <div class="container bloque-contacto">
+            <p id="invitacion">Puedes dejar tu contacto aquí, y proximamente te escribiremos.</p>
+        </div>
+
+        <div class="row">
+            <form ngNoForm #mensajeForm action="https://formspree.io/f/xovdzpvd" method="POST" id="mensajeForm" (submit)="onEnviar(mensajeForm)">
+                <div class="col-md-12">
+                    <div class="form-group">
+                        <label for="">Nombre</label>
+                        <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Nombre y apellido" required> 
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="form-group">
+                        <label for="">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Email de contacto" required>
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="form-group">
+                        <label for="">Mensaje</label>
+                        <input type="text" class="form-control" id="mensaje" name="mensaje" placeholder="Deja aquí tu mensaje..." required>
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="form-group">
+                        <label for="">Teléfono (opcional)</label>
+                        <input type="number" class="form-control" id="telefono" name="telefono" placeholder="Numero telefónico (opcional)">
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <button type="submit" id="boton-enviar" class="btn btn-primary full-width"><b>Enviar</b></button>
+                </div>
+            </form>                     
+        </div>
+        <p id="invitacion">Saludos !!!</p>    
+         
+    </div>
+</section>

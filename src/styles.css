@@ -1,0 +1,91 @@
+
+:root {
+    scroll-behavior: smooth;
+}
+
+/*------Recuadro de secciones--------*/
+
+.recuadro {
+    margin: 100px;
+}
+
+.seccion {
+    align-content: center;
+    text-align:center;
+    background:black;
+    border-radius: 10px;
+    padding:40px;
+    margin:0 auto;
+    border-bottom:3px solid red;
+    border-left:3px solid orange;
+    border-top:3px solid yellow;
+    border-right:3px solid green;
+}
+
+
+/*-------TIULO DE SECCION--------*/
+
+.titulo-seccion {
+    margin-bottom:25px;
+}
+
+.titular {   
+    font-size: 2em;
+    font-weight:300;
+    margin:0 0 30px 30px;
+    position:relative;
+    display:inline-block
+}
+
+.titular:after {
+    position:absolute;
+    content:'';
+    top:100%;
+    height:1px;
+    width:50px;
+    left:0;
+    right:0;
+    margin:0 auto;  
+}
+
+
+/*-------Desbloqueo de BOTON AGREGAR-------*/
+app-boton-agregar {
+    display: inline;
+}
+
+/*----Desbloqueo de BOTON EDITAR Y BORRAR-------*/
+app-boton-borrar, app-boton-editar {
+    display: inline;
+}
+
+
+
+/* PRACTICA DE ESTILOS EN MODALES*/
+
+
+.modal-editar {
+    background: rgb(197, 197, 21);
+    border-bottom:4px solid red;
+    border-left:4px solid orange;
+    border-top:4px solid yellow;
+    border-right:4px solid green;    
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.seccion-contenido {
+    align-content: center;
+    text-align:center;
+    background:rgb(219, 215, 215);
+    border-radius: 10px;
+    padding:40px;
+    margin:0 auto;
+    border-bottom:2px solid red;
+    border-left:2px solid orange;
+    border-top:2px solid yellow;
+    border-right:2px solid green;
+}
